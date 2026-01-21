@@ -7,7 +7,7 @@ służy
 Lista wymagań, które powinno zawierać MVP:
 - [ ] Rejestracja i autoryzacja użytkowników
 - [ ] Podstawowa logika biznesowa
-- [ ] Eksport/Import danych
+- [x] Eksport/Import danych
 - [x] Inicjalizacja repozytorium i środowiska pracy
 ## 3. Stos Technologiczny
 * **Język programowania:** Python / C# / JavaScript
